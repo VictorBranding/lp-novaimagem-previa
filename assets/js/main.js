@@ -27,7 +27,11 @@ var HOST_REAL = "lp.novaimagem.med.br";
 
   (function () {
     var root = document.documentElement;
-    if (!root.classList.contains("anim")) return;
+
+    if (!root.classList.contains("anim")) {
+      document.querySelectorAll("svg.hero__waves, svg.process__waves, svg.history__waves, svg.final__waves, svg.simbolo-defs").forEach(function (s) { if (s.pauseAnimations) s.pauseAnimations(); });
+      return;
+    }
     window.__animOk = true;
 
     function splitWords(el, startDelay) {
