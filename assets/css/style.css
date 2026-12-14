@@ -203,6 +203,11 @@ figure { margin: 0; }
 .faq details p { padding: 0 22px 20px; margin: 0; color: var(--muted); }
 .faq details p a { color: var(--wine); font-weight: 700; }
 
+.faq__site { display: block; position: relative; padding: 20px 60px 20px 22px; border-radius: var(--radius-sm); background: var(--gold); color: var(--wine-ink); font-weight: 700; text-decoration: none; transition: background .2s; }
+.faq__site:hover { background: var(--gold-light); }
+.faq__site-seta { position: absolute; right: 20px; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border-radius: 50%; background: var(--white); color: var(--wine); display: grid; place-items: center; }
+.faq__site-seta .ico { width: 16px; height: 16px; }
+
 .footer { background: var(--wine-ink); color: rgba(255,255,255,.88); padding: 56px 0 96px; font-size: 1rem; }
 .footer__grid { display: grid; gap: 28px; }
 .footer__logo { width: 170px; height: auto; }
