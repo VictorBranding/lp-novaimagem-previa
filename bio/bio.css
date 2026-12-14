@@ -1,4 +1,5 @@
-.bio { position: relative; overflow: hidden; isolation: isolate; min-height: 100svh; color: #fff; padding: 44px 20px 48px;
+body { background: var(--wine-ink); }
+.bio { position: relative; overflow: hidden; isolation: isolate; color: #fff; padding: 44px 20px 48px;
   background: radial-gradient(120% 80% at 80% 0%, #7a1d1c 0%, var(--wine) 45%, var(--wine-ink) 100%); }
 .bio__waves { position: absolute; z-index: -1; pointer-events: none; overflow: visible; fill: var(--gold); width: 760px; left: 50%; top: 40px; translate: -50% 0; opacity: .09; }
 .bio__in { max-width: 460px; margin: 0 auto; }
